@@ -1,7 +1,9 @@
 # Roman Urdu Cyber-Abuse Detection Using Machine Learning and Explainable AI
 
-**Author:** Maria Riaz | **Reg. No.:** FA-26 RCS-001
-**Course:** DSC306 – Research Methodology and Experimental Plan (Assignment 3)
+
+**Author:** Maria Riaz  
+**Reg. No.:** FA-26 RCS-001  
+**Course:** DSC306 – Research Methodology and Experimental Plan (Assignment 3)  
 **Instructor:** Dr. Sadaf Yasmin
 
 ## Overview
@@ -14,29 +16,31 @@ and LIME/SHAP explanations.
 
 ## Files
 - `FA-26RCS-001_Maria_Riaz_A3_code.ipynb` – complete notebook with all experiments
-- `dataset.csv` – Roman Urdu Cyber Abuse Dataset (columns: id, comment, label)
+- `archive.zip` – Roman Urdu Cyber Abuse Dataset (Kaggle zip file containing the CSV)
 
 ## Dataset
 Roman Urdu Cyber Abuse Dataset (Kaggle, H. Hassan):
 https://www.kaggle.com/datasets/hassan7838/roman-urdu-cyber-abuse-dataset
+
 5,004 comments originally; 4,509 after normalization and duplicate removal.
 Labels: H (Hate/Abusive), O (Ordinary).
 
 ## Requirements
-Python 3.9+ and the following libraries:
-pip install pandas numpy scikit-learn matplotlib scipy lime shap
+This notebook is designed to run in **Google Colab** (Python 3). It uses:
 
-## How to run
-**Option A – Google Colab (recommended)**
-1. Open https://colab.research.google.com and choose File > Upload notebook.
-2. Upload the `.ipynb` file from this repository.
-3. Upload `dataset.csv` using the Files panel on the left.
-4. Run all cells in order: Runtime > Run all.
+```
+pandas numpy scikit-learn matplotlib scipy lime shap
+```
 
-**Option B – Locally**
-1. Download this repository and install the requirements above.
-2. Put `dataset.csv` in the same folder as the notebook.
-3. Run: `jupyter notebook` and open the notebook, then Run All.
+Most are pre-installed in Colab. The notebook installs LIME and SHAP if needed.
+
+## How to run (Google Colab)
+1. Download `archive.zip` from this repository (click the file, then the download icon).
+2. Click the **Open in Colab** button at the top of this page, or open
+   https://colab.research.google.com and choose File > Upload notebook.
+3. Run the first cell, click **Choose files**, and select `archive.zip` when asked.
+4. Run all remaining cells in order: Runtime > Run all.
+5. Results, tables and figures appear in the notebook outputs.
 
 ## Experiments (in order of the notebook)
 1. Data cleaning, normalization and duplicate removal
